@@ -65,5 +65,12 @@ export class NotesService {
 
     this.notes.splice(index, 1);
   }
+  findContent(word: string): Note[] {
+
+  return this.notes.filter((note) =>
+    note.content.toLowerCase().includes(word.toLowerCase())
+  );
 
 }
+
+}// AUMENTAR UN METODO QUUE SE LLAME FINDCONTEND QUE RECIBA UNA PALABRA Y SE TIEEN QUE ENCONTAR ESTE EN DISTINTOS CONTENIDOS DE LAS NOTAS Y RETORNAR LAS NOTAS QUE CONTENGAN ESA PALABRA EN SU CONTENIDO. SI NO SE ENCUENTRA NINGUNA NOTA, RETORNAR UN ARRAY VACIO.

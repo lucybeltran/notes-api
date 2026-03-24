@@ -1,0 +1,19 @@
+meta {
+  name: crear
+  type: http
+  seq: 2
+}
+
+post {
+  url: http://localhost:3000/notes
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "title": "Rutina diaria",
+    "content": "Estudiar, programar, hacer ejercicio"
+  }
+  
+}

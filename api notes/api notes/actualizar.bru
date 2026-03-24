@@ -1,0 +1,18 @@
+meta {
+  name: actualizar
+  type: http
+  seq: 3
+}
+
+put {
+  url: http://localhost:3000/notes/ae1692d4-57a8-490e-937c-f89d3f1d52f1
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "title": "Rutina diaria",
+    "content": "Estudiar, programar, hacer ejercicio y dormir "
+  }
+}

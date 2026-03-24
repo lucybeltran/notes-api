@@ -37,5 +37,9 @@ export class NotesController {
   remove(@Param('id') id: string): void {
     return this.notesService.remove(id);
   }
+@Get('search/:word')
+findContent(@Param('word') word: string): Note[] {
+  return this.notesService.findContent(word);
+}
 
 }
